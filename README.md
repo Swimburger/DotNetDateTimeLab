@@ -15,7 +15,7 @@ Input never leaves the browser. Results reflect the bundled .NET 11 runtime, ICU
 
 ## Prerequisites
 
-- .NET SDK 11.0.100 or later in the 11.0 feature band
+- .NET SDK 11.0.101 or later in the 11.0 feature band
 - .NET `wasm-tools` workload
 - Node.js 22.18 or later
 - pnpm 12
